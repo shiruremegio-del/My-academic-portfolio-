@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Academic Portfolio | Francyl D. Remegio</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: #ffffff;
+            color: #222222;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.7;
+        }
+
+        header {
+            text-align: center;
+            padding: 42px 20px 30px;
+            border-bottom: 3px solid #1e3a8a;
+        }
+
+        header h1 {
+            margin: 0;
+            color: #1e3a8a;
+            font-size: clamp(25px, 5vw, 36px);
+            letter-spacing: 1px;
+        }
+
+        header h2 {
+            margin: 8px 0;
+            color: #0f766e;
+            font-size: 19px;
+            font-weight: 600;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            color: #666666;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px 22px;
+            padding: 14px 12px;
+            border-bottom: 1px solid #dddddd;
+            background: #ffffff;
+        }
+
+        nav a {
+            color: #1e3a8a;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #0f766e;
+            text-decoration: underline;
+        }
+
+        main {
+            width: min(900px, 92%);
+            margin: 30px auto;
+        }
+
+        section {
+            margin-bottom: 34px;
+            scroll-margin-top: 18px;
+        }
+
+        h3.section-title {
+            color: #1e3a8a;
+            font-size: 21px;
+            margin: 0 0 14px;
+            padding-bottom: 7px;
+            border-bottom: 2px solid #0f766e;
+        }
+
+        .intro {
+            padding: 18px 20px;
+            border-left: 4px solid #0f766e;
+            background: #f8fafc;
+        }
+
+        .intro p {
+            margin: 0;
+        }
+
+        .table-wrap {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 11px 13px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        th {
+            background: #eef2ff;
+            color: #1e3a8a;
+            font-weight: bold;
+        }
+
+        tbody tr:nth-child(even) {
+            background: #f8fafc;
+        }
+
+        .reflection {
+            padding: 18px 20px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            background: #ffffff;
+        }
+
+        .reflection p {
+            margin: 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px 15px;
+            border-top: 2px solid #1e3a8a;
+            color: #666666;
+            font-size: 14px;
+        }
+
+        footer strong {
+            display: block;
+            color: #1e3a8a;
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 30px 14px 24px;
+            }
+
+            nav {
+                gap: 10px 15px;
+            }
+
+            nav a {
+                font-size: 13px;
+            }
+
+            main {
+                width: 94%;
+                margin: 22px auto;
+            }
+
+            th, td {
+                padding: 9px;
+                font-size: 14px;
+            }
+
+            h3.section-title {
+                font-size: 19px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>MY ACADEMIC PORTFOLIO</h1>
+        <h2>Introduction to Computing</h2>
+        <p>A collection of my learning experiences, projects, and skills</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#accomplishments">Accomplishments</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#reflection">Reflection</a>
+    </nav>
+
+    <main>
+        <section id="home">
+            <h3 class="section-title">1. HOME</h3>
+            <div class="intro">
+                <p>Welcome to my academic portfolio. This website showcases my personal information, academic accomplishments, projects, and skills developed throughout my learning journey in Introduction to Computing.</p>
+            </div>
+        </section>
+
+        <section id="about">
+            <h3 class="section-title">2. ABOUT ME</h3>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Personal Information</th>
+                            <th>Details</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Full Name</td><td>Francyl D. Remegio</td></tr>
+                        <tr><td>Course</td><td>Bachelor of Science in Entertainment and Multimedia Computing</td></tr>
+                        <tr><td>Year Level</td><td>1st Year College</td></tr>
+                        <tr><td>Section</td><td>1-B</td></tr>
+                        <tr><td>School</td><td>State University of Northern Negros</td></tr>
+                        <tr><td>Subject</td><td>Introduction to Computing</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="accomplishments">
+            <h3 class="section-title">3. ACADEMIC ACCOMPLISHMENTS</h3>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Activities</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Classroom Activities</td><td>Completed different academic exercises.</td></tr>
+                        <tr><td>Spreadsheet Activities</td><td>Practiced organizing and calculating data.</td></tr>
+                        <tr><td>Programming Exercises</td><td>Practiced basic Python programming.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h3 class="section-title">4. MY PROJECTS</h3>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Project Title</th>
+                            <th>Description</th>
+                            <th>Technology</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Student Grade Spreadsheet</td><td>A spreadsheet for organizing student grades.</td><td>Microsoft Excel</td></tr>
+                        <tr><td>Personal Website</td><td>A simple website showcasing my portfolio.</td><td>HTML</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h3 class="section-title">5. MY SKILLS</h3>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Skills</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>HTML</td><td>Creating basic website structures.</td></tr>
+                        <tr><td>CSS</td><td>Basic website styling.</td></tr>
+                        <tr><td>Python</td><td>Writing basic computer programs.</td></tr>
+                        <tr><td>Microsoft Excel</td><td>Organizing and calculating data.</td></tr>
+                        <tr><td>Problem Solving</td><td>Understanding and solving problems.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="reflection">
+            <h3 class="section-title">6. MY REFLECTION</h3>
+            <div class="reflection">
+                <p>I learned the basics of computing, programming, and website development. I encountered challenges in understanding programming concepts and writing code. However, through practice and patience, I gradually improved my knowledge and skills. This subject helped me become more familiar with technology and encouraged me to continue learning and improving.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <strong>THANK YOU FOR VISITING!</strong>
+        <div>Introduction to Computing</div>
+        <div>&copy; 2026 My Academic Portfolio</div>
+    </footer>
+</body>
+</html>
